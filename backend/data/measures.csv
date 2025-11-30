@@ -1,0 +1,16 @@
+measure_id,name,category,default_saving_pct,capex_per_m2,capex_fixed,applicability,description
+M001,LED Lighting Retrofit,CAPEX,0.15,45,0,ALL,Replace existing lighting with LED fixtures
+M002,HVAC Optimization,OPERATIONAL,0.12,0,0,ALL,Optimize HVAC schedules and setpoints
+M003,Solar PV Installation,CAPEX,0.25,180,0,ALL,Rooftop solar photovoltaic system
+M004,BMS Upgrade,CAPEX,0.18,65,0,ALL,Building Management System upgrade for better control
+M005,Chiller Replacement,CAPEX,0.22,0,250000,RETAIL,High-efficiency chiller replacement
+M006,Window Film,CAPEX,0.08,35,0,ALL,Solar control window film to reduce cooling load
+M007,Lighting Controls,CAPEX,0.10,28,0,ALL,Occupancy sensors and daylight harvesting
+M008,Variable Speed Drives,CAPEX,0.14,0,85000,ALL,VSD installation on HVAC motors
+M009,Insulation Upgrade,CAPEX,0.09,42,0,ALL,Roof and wall insulation improvements
+M010,Tenant Engagement Program,OPERATIONAL,0.06,0,15000,RETAIL,Energy awareness and behavior change program
+M011,After-Hours Shutdown,OPERATIONAL,0.11,0,0,ALL,Automated shutdown of non-essential equipment
+M012,Cool Roof Coating,CAPEX,0.07,22,0,ALL,Reflective roof coating to reduce heat gain
+M013,Smart Metering,CAPEX,0.05,18,0,ALL,Sub-metering and real-time monitoring
+M014,Heat Recovery,CAPEX,0.16,0,120000,OFFICE,Heat recovery from HVAC systems
+M015,Demand Response,OPERATIONAL,0.08,0,25000,ALL,Participation in demand response programs
